@@ -1,0 +1,131 @@
+RESET CSS
+*{
+  margin: 0;
+  padding: 0;
+}
+
+/* HEADER */
+header {
+  box-shadow: rgba(49, 49, 49, 0.15) 1.95px 1.95px 2.6px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30px;
+  font-size: 30px;
+}
+
+.navbar > ul > li{ 
+  display: inline;
+  padding: 0 10px;
+}
+
+.navbar > ul > li> a{
+  font-size: 20px;
+}
+
+.navbar > ul > li > a:hover{
+  color: rgb(95, 71, 235);
+}
+
+ a {
+  text-decoration: none;
+  color: black
+}
+
+.logo a{
+  font-size: 32px;
+}
+
+/* HERO SECTION */
+#hero{
+  padding: 50px 0px;
+  text-align: center;
+}
+#hero h3{
+  font-size: 30px;
+  margin: 20px 0px;
+}
+#hero p{
+  font-size: 20px;
+  margin-bottom:auto ; 
+}
+#hero div{
+  width: fit-content;
+  margin: auto;
+}
+
+/* BLOG/ARTICLES SECTION */
+
+#blog {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+#blog h2 {
+  font-size: 2rem;
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.card-grid > div {
+  background-color: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  text-align: center;
+}
+
+.card-grid > div:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+.card-grid img {
+  width: 100%;
+  height: 200px; 
+  object-fit: cover; 
+  display: block;
+}
+
+.card-grid p {
+  font-size: 1rem;
+  font-weight: bold;
+  padding: 15px;
+}
+
+/* Footer */
+footer {
+  padding: 0%; 
+  text-align: center;
+  padding: 40px 20px;
+  background: #030303;
+  margin-top: 40px;
+  font-size:large;
+}
+footer p {
+  font-size: 13px;
+  color: #faf6f6;
+}
+footer a {
+  margin: 0 5px;
+  color: rgb(248, 242, 242);
+  text-decoration: none;
+  font-size: 13px;
+}
+.tags {
+  margin-bottom: 20px;
+  font-size: 12px;
+  color: #fcf9f9;
+}
+footer h2 {
+  color: #faf6f6;
+}
